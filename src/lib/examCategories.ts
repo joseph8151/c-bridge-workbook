@@ -309,7 +309,7 @@ export const examGroups: ExamGroupMeta[] = [
     categoryId: "employment-aptitude",
     label: "국내 취업·공공기관",
     description: "국내 취업·공공기관·무역 실무 시험",
-    testSlugs: ["eps-topik", "spa", "versant", "trade-english"],
+    testSlugs: ["eps-topik", "spa", "versant", "trade-english", "aviation-radio-operator", "land-radio-operator"],
   },
   {
     id: "japan-employment",
@@ -358,7 +358,7 @@ export const examGroups: ExamGroupMeta[] = [
     categoryId: "data-certification",
     label: "IT·정보처리",
     description: "소프트웨어 설계·개발, 데이터베이스, 정보시스템 구축 등 IT 실무 자격시험",
-    testSlugs: ["information-processing-engineer"],
+    testSlugs: ["information-processing-engineer", "information-security-risk-manager"],
   },
 
   // ---------------- CLOUD & IT CERTIFICATION ----------------

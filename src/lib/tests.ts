@@ -901,6 +901,30 @@ export const tests: Test[] = [
       "미국 FAA 라디오 텔레포니 영어평가입니다. EPTA·ICAO English와 목적이 다른 시험으로, 교신 상황 중심으로 대비합니다.",
     badges: ["자료가 부족한 시험 추천"],
   },
+  {
+    id: "aviation-radio-operator",
+    slug: "aviation-radio-operator",
+    name: "항공무선통신사",
+    group: "PROFESSIONAL",
+    bonusTypes: ["PROFESSIONAL"],
+    tagline: "항공기 무선설비 운용 국가자격증",
+    description:
+      "영어시험이 아닙니다. 항공기 무선설비를 운용하기 위한 국가자격증입니다. 전파법규, 기초전파공학, 통신보안, 영어, 실기(포네틱코드) 영역을 문제풀이 중심으로 준비하는 Self-Study 구성입니다.",
+    keywords: ["항공무선통신사", "항공무선통신사 자격증", "항공무선통신사 교재", "무선통신사"],
+    badges: ["자료가 부족한 시험 추천"],
+  },
+  {
+    id: "land-radio-operator",
+    slug: "land-radio-operator",
+    name: "육상무선통신사",
+    group: "PROFESSIONAL",
+    bonusTypes: ["PROFESSIONAL"],
+    tagline: "육상·선박 무선설비 운용 국가자격증",
+    description:
+      "영어시험이 아닙니다. 선박 등 육상 무선국의 무선설비를 운용하기 위한 국가자격증입니다. 전파법규, 기초전파공학, 통신보안 등 시험 범위를 문제풀이 중심으로 준비하는 Self-Study 구성입니다.",
+    keywords: ["육상무선통신사", "육상무선통신사 자격증", "육상무선통신사 교재", "무선통신사"],
+    badges: ["자료가 부족한 시험 추천"],
+  },
 
   // ---------------- OVERSEAS_EMPLOYMENT ----------------
   {
@@ -1209,6 +1233,17 @@ export const tests: Test[] = [
     description:
       "소프트웨어 설계, 개발, 데이터베이스, 프로그래밍 언어, 정보시스템 구축을 문제풀이 중심으로 준비하는 Self-Study 구성입니다.",
     keywords: ["정보처리기사", "정보처리기사 필기", "IT 자격증"],
+  },
+  {
+    id: "information-security-risk-manager",
+    slug: "information-security-risk-manager",
+    name: "정보보호위험관리사",
+    group: "DATA_CERTIFICATION",
+    bonusTypes: ["VOCAB"],
+    tagline: "정보보호 위험관리 자격시험",
+    description:
+      "정보보호 위험관리 체계, 위협·취약점 분석, 보안 대책 수립 등 시험 범위를 문제풀이 중심으로 준비하는 Self-Study 구성입니다.",
+    keywords: ["정보보호위험관리사", "정보보호위험관리사 자격증", "정보보안 자격증"],
   },
   // ---------------- CLOUD_IT_CERTIFICATION ----------------
   {
